@@ -1,69 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://megahercio.com/electronica/amd-completa-compra-world-labs/</loc>
+    <loc>https://megahercio.com/electronica/take-two-dmca-gta-6-github/</loc>
     <news:news>
       <news:publication>
         <news:name>Megahercio</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-11-17T22:25:00+01:00</news:publication_date>
-      <news:title>AMD cierra la compra de World Labs e incorpora a Fei-Fei Li como científica jefe</news:title>
+      <news:publication_date>2026-11-27T15:10:00+01:00</news:publication_date>
+      <news:title>Take-Two logra que GitHub retire 3.007 repositorios de ports no oficiales de GTA 6 para PC</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://megahercio.com/informatica/microsoft-ignite-windows-agentes/</loc>
+    <loc>https://megahercio.com/informatica/sap-incidente-seguridad-github/</loc>
     <news:news>
       <news:publication>
         <news:name>Megahercio</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-11-17T22:20:00+01:00</news:publication_date>
-      <news:title>Microsoft convierte Windows en un sistema para agentes de IA con ejecución local y contenedores</news:title>
+      <news:publication_date>2026-11-27T15:00:00+01:00</news:publication_date>
+      <news:title>SAP confirma un incidente de seguridad; Der Spiegel lo sitúa en GitHub con tokens de empleados robados</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://megahercio.com/electronica/nvidia-nemotron-science-agentes/</loc>
+    <loc>https://megahercio.com/informatica/microsoft-hotpatch-emergencia-windows-server/</loc>
     <news:news>
       <news:publication>
         <news:name>Megahercio</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-11-17T22:16:00+01:00</news:publication_date>
-      <news:title>NVIDIA presenta Rubin HPC con más de 50.000 núcleos CUDA y Nemotron for Science para agentes científicos</news:title>
+      <news:publication_date>2026-11-27T14:52:00+01:00</news:publication_date>
+      <news:title>Microsoft lanza un hotpatch de emergencia contra las caídas de Windows Server 2025</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://megahercio.com/ia/openai-gpt-6-2-astra-sol/</loc>
+    <loc>https://megahercio.com/ia/fcc-spacex-millon-satelites-ia/</loc>
     <news:news>
       <news:publication>
         <news:name>Megahercio</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-11-17T22:15:00+01:00</news:publication_date>
-      <news:title>OpenAI lanza GPT-6.2 Astra y Sol con API más barata y avances en ciencia y diseño 3D</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://megahercio.com/electronica/demanda-pacto-precios-dram-fabricantes/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Megahercio</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-16T14:08:00+01:00</news:publication_date>
-      <news:title>Una jueza rechaza archivar la demanda contra Samsung, SK hynix y Micron por pactar precios de RAM</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://megahercio.com/ia/anthropic-claude-fable-seguridad-mythos/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Megahercio</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-16T14:05:00+01:00</news:publication_date>
-      <news:title>Claude Fable 5.2 reduce los bloqueos en seguridad mientras Mythos 5.2 mejora la caza de fallos</news:title>
+      <news:publication_date>2026-11-27T14:50:00+01:00</news:publication_date>
+      <news:title>La FCC autoriza a SpaceX una constelación de hasta un millón de satélites para centros de datos de IA</news:title>
     </news:news>
   </url>
 </urlset>
