@@ -1,102 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://megahercio.com/electronica/gtx-970-pasa-8gb-vram/</loc>
+    <loc>https://megahercio.com/ia/gpt-6-3-astra-openai/</loc>
     <news:news>
       <news:publication>
         <news:name>Megahercio</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09T14:15:00+01:00</news:publication_date>
-      <news:title>Una GTX 970 pasa de 4 a 8 GB de memoria con un modificador y una plancha de ropa</news:title>
+      <news:publication_date>2026-12-11T22:17:00+01:00</news:publication_date>
+      <news:title>OpenAI lanza GPT-6.3 Astra con análisis de audio y vídeo y un modo para tareas de horas</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://megahercio.com/electronica/apple-iphone-pro-resistente/</loc>
+    <loc>https://megahercio.com/electronica/nvidia-reflex-frame-warp/</loc>
     <news:news>
       <news:publication>
         <news:name>Megahercio</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09T14:10:00+01:00</news:publication_date>
-      <news:title>Los próximos iPhone Pro podrían ser más resistentes gracias al titanio impreso en 3D</news:title>
+      <news:publication_date>2026-12-11T22:16:30+01:00</news:publication_date>
+      <news:title>NVIDIA estrena Reflex 2 con Frame Warp en The Finals para reducir la latencia al mover la cámara</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://megahercio.com/electronica/gta-vi-asus-rog-ally/</loc>
+    <loc>https://megahercio.com/ia/gemini-transcribe-audio-google/</loc>
     <news:news>
       <news:publication>
         <news:name>Megahercio</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09T13:57:00+01:00</news:publication_date>
-      <news:title>Jugar a GTA VI en una ROG Ally exige pasar por la PS5: así salió la prueba de HardZone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://megahercio.com/electronica/gta-vi-samsung-tvs-xbox/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Megahercio</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:55:00+01:00</news:publication_date>
-      <news:title>GTA VI ya se puede jugar en televisores Samsung sin consola con la app de Xbox</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://megahercio.com/electronica/doj-megaspeed-nvidia-contrabando/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Megahercio</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:50:00+01:00</news:publication_date>
-      <news:title>Según EE. UU., Megaspeed habría vendido a China servidores con chips Nvidia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://megahercio.com/electronica/intel-core-2000-raptor-lake-next/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Megahercio</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:50:00+01:00</news:publication_date>
-      <news:title>Intel Core 2000 filtrado: los Raptor Lake Next que funcionarían con DDR4 y LGA 1700</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://megahercio.com/informatica/microsoft-patch-tuesday-1541-fallos/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Megahercio</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:48:51+01:00</news:publication_date>
-      <news:title>Microsoft cierra el año con 1.541 fallos corregidos y cuatro zero-days</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://megahercio.com/ia/anthropic-prohibe-claude-criptografia/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Megahercio</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:32:00+01:00</news:publication_date>
-      <news:title>Anthropic prohíbe usar Claude para romper la criptografía de uso amplio</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://megahercio.com/ia/nano-banana-3-control-creativo/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Megahercio</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:30:00+01:00</news:publication_date>
-      <news:title>Nano Banana 3: Google añade capas, transparencia y edición precisa con IA</news:title>
+      <news:publication_date>2026-12-11T22:16:00+01:00</news:publication_date>
+      <news:title>Google lanza Gemini Transcribe para convertir en texto llamadas y grabaciones de hasta ocho horas</news:title>
     </news:news>
   </url>
 </urlset>

@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://megahercio.com/</loc>
-    <lastmod>2026-12-09T14:15:00+01:00</lastmod>
+    <lastmod>2026-12-11T22:19:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/ia/</loc>
-    <lastmod>2026-12-09T13:32:00+01:00</lastmod>
+    <lastmod>2026-12-11T22:17:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/ia/pagina/2/</loc>
@@ -14,15 +14,15 @@
   </url>
   <url>
     <loc>https://megahercio.com/ia/pagina/3/</loc>
-    <lastmod>2026-11-04T12:57:00+01:00</lastmod>
+    <lastmod>2026-11-05T09:20:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/electronica/</loc>
-    <lastmod>2026-12-09T14:15:00+01:00</lastmod>
+    <lastmod>2026-12-11T22:16:30+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/electronica/pagina/2/</loc>
-    <lastmod>2026-11-14T18:40:00+01:00</lastmod>
+    <lastmod>2026-11-15T10:20:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/electronica/pagina/3/</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://megahercio.com/informatica/</loc>
-    <lastmod>2026-12-09T13:50:21+01:00</lastmod>
+    <lastmod>2026-12-11T22:19:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/informatica/pagina/2/</loc>
@@ -42,11 +42,11 @@
   </url>
   <url>
     <loc>https://megahercio.com/ultimas/</loc>
-    <lastmod>2026-12-09T14:15:00+01:00</lastmod>
+    <lastmod>2026-12-11T22:19:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/ultimas/pagina/2/</loc>
-    <lastmod>2026-11-27T14:50:00+01:00</lastmod>
+    <lastmod>2026-12-09T13:50:21+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/ultimas/pagina/3/</loc>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://megahercio.com/ultimas/pagina/5/</loc>
-    <lastmod>2026-11-09T16:08:00+01:00</lastmod>
+    <lastmod>2026-11-11T20:04:43+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/ultimas/pagina/6/</loc>
@@ -73,8 +73,20 @@
     <lastmod>2026-11-04T12:57:00+01:00</lastmod>
   </url>
   <url>
+    <loc>https://megahercio.com/temas/agentes-ia/</loc>
+    <lastmod>2026-12-11T22:17:00+01:00</lastmod>
+  </url>
+  <url>
+    <loc>https://megahercio.com/temas/agentes-ia/pagina/2/</loc>
+    <lastmod>2026-11-15T09:15:00+01:00</lastmod>
+  </url>
+  <url>
+    <loc>https://megahercio.com/temas/agentes-ia/pagina/3/</loc>
+    <lastmod>2026-11-05T09:20:00+01:00</lastmod>
+  </url>
+  <url>
     <loc>https://megahercio.com/temas/ciberseguridad/</loc>
-    <lastmod>2026-12-09T13:50:21+01:00</lastmod>
+    <lastmod>2026-12-11T22:19:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/temas/ciberseguridad/pagina/2/</loc>
@@ -85,24 +97,12 @@
     <lastmod>2026-11-04T12:57:00+01:00</lastmod>
   </url>
   <url>
-    <loc>https://megahercio.com/temas/agentes-ia/</loc>
-    <lastmod>2026-11-27T15:00:00+01:00</lastmod>
-  </url>
-  <url>
-    <loc>https://megahercio.com/temas/agentes-ia/pagina/2/</loc>
-    <lastmod>2026-11-12T18:56:00+01:00</lastmod>
-  </url>
-  <url>
-    <loc>https://megahercio.com/temas/agentes-ia/pagina/3/</loc>
-    <lastmod>2026-11-01T16:20:00+01:00</lastmod>
-  </url>
-  <url>
     <loc>https://megahercio.com/temas/tarjetas-graficas/</loc>
-    <lastmod>2026-12-09T14:15:00+01:00</lastmod>
+    <lastmod>2026-12-11T22:16:30+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/temas/tarjetas-graficas/pagina/2/</loc>
-    <lastmod>2026-11-06T12:48:00+01:00</lastmod>
+    <lastmod>2026-11-09T16:08:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/temas/memoria-ram/</loc>
@@ -114,19 +114,23 @@
   </url>
   <url>
     <loc>https://megahercio.com/temas/windows-11/</loc>
-    <lastmod>2026-12-09T13:50:21+01:00</lastmod>
+    <lastmod>2026-12-11T22:19:00+01:00</lastmod>
+  </url>
+  <url>
+    <loc>https://megahercio.com/temas/gemini/</loc>
+    <lastmod>2026-12-11T22:16:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/temas/linux/</loc>
     <lastmod>2026-11-19T12:27:00+01:00</lastmod>
   </url>
   <url>
-    <loc>https://megahercio.com/temas/gemini/</loc>
-    <lastmod>2026-12-09T13:30:00+01:00</lastmod>
+    <loc>https://megahercio.com/temas/nvidia/</loc>
+    <lastmod>2026-12-11T22:16:30+01:00</lastmod>
   </url>
   <url>
-    <loc>https://megahercio.com/temas/nvidia/</loc>
-    <lastmod>2026-12-09T14:15:00+01:00</lastmod>
+    <loc>https://megahercio.com/temas/openai/</loc>
+    <lastmod>2026-12-11T22:17:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/temas/amd/</loc>
@@ -145,16 +149,12 @@
     <lastmod>2026-12-09T14:10:00+01:00</lastmod>
   </url>
   <url>
-    <loc>https://megahercio.com/temas/openai/</loc>
-    <lastmod>2026-11-17T22:15:00+01:00</lastmod>
-  </url>
-  <url>
     <loc>https://megahercio.com/temas/ssd/</loc>
     <lastmod>2026-12-09T13:57:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/temas/chatgpt/</loc>
-    <lastmod>2026-11-17T22:15:00+01:00</lastmod>
+    <lastmod>2026-12-11T22:17:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/temas/contrasenas-passkeys/</loc>
@@ -170,11 +170,11 @@
   </url>
   <url>
     <loc>https://megahercio.com/temas/</loc>
-    <lastmod>2026-12-09T14:15:00+01:00</lastmod>
+    <lastmod>2026-12-11T22:19:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/autores/cristian-moriche/</loc>
-    <lastmod>2026-12-09T14:15:00+01:00</lastmod>
+    <lastmod>2026-12-11T22:19:00+01:00</lastmod>
   </url>
   <url>
     <loc>https://megahercio.com/aviso-legal/</loc>
