@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://megahercio.com/electronica/seagate-agota-discos-duros-precios-ia/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Megahercio</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:51:00+01:00</news:publication_date>
+      <news:title>Seagate agota toda su producción de discos duros de 2027 y sube márgenes en plena escasez</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://megahercio.com/informatica/ubuntu-24-04-criptografia-poscuantica-canonical/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Megahercio</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:50:00+01:00</news:publication_date>
+      <news:title>Canonical abre las pruebas de criptografía poscuántica en Ubuntu 24.04 con OpenSSL 3.5</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://megahercio.com/informatica/discord-phoenix-cliente-rust-electron/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Megahercio</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:49:00+01:00</news:publication_date>
+      <news:title>Discord jubila Electron y estrena Phoenix, su nuevo cliente en Rust para escritorio y móvil</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://megahercio.com/ia/deepmind-canos-redes-electricas-ia/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Megahercio</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:48:00+01:00</news:publication_date>
+      <news:title>Google DeepMind presenta dos modelos de IA para aliviar la congestión eléctrica en milisegundos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://megahercio.com/ia/gpt-6-3-astra-openai/</loc>
     <news:news>
       <news:publication>
